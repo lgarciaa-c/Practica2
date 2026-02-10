@@ -81,7 +81,6 @@
             // 
             // trmCronometro
             // 
-            trmCronometro.Enabled = true;
             trmCronometro.Interval = 200;
             trmCronometro.Tick += trmCronometro_Tick;
             // 
